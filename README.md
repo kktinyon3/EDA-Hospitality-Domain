@@ -21,3 +21,9 @@ An Extract, Transform, Load (ETL) process is then used to copy and transform thi
 
 ## Role of the Data Analyst:
 Data analysts and scientists query the Data Warehouse using SQL or extract data into CSV files for further analysis. The goal is to identify trends, improve occupancy rates, optimize pricing strategies, and ultimately increase revenue.
+
+## Key Objectives
+- Understand booking trends across cities and hotel types  
+- Analyze revenue performance and identify key growth areas  
+- Detect seasonal or channel-based booking patterns  
+- Provide actionable recommendations for management  
