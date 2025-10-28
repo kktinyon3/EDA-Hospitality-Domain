@@ -16,8 +16,8 @@ Customers can book rooms through multiple channels, including:
 - Third-party booking platforms such as MakeYourTrip, LogTrip, Tripster, etc
 - Offline bookings via phone or in-person reservations
 
-All booking, cancellation, and related transactional data is stored in the company’s operational database (OLTP).
-An Extract, Transform, Load (ETL) process is then used to copy and transform this data into a Data Warehouse (DW), which serves as the central source for analysis.
+OLTP (online transational processing): All booking, cancellation, and related transactional data is stored in the company’s operational database.
+OLAP (online analytical processing): An Extract, Transform, Load (ETL) process is then used to copy and transform this data into a Data Warehouse (DW), which serves as the central source for analysis. 
 
 ## Role of the Data Analyst:
 Data analysts and scientists query the Data Warehouse using SQL or extract data into CSV files for further analysis. The goal is to identify trends, improve occupancy rates, optimize pricing strategies, and ultimately increase revenue.
