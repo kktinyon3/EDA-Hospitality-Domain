@@ -12,9 +12,9 @@ ABC Ltd has been experiencing increasing competition in the market, which has st
 ## Data Sources and Infrastructure:
 Customers can book rooms through multiple channels, including:
 
--->ABC Ltd’s official website
--->Third-party booking platforms such as MakeYourTrip, LogTrip, and Tripster
---> Offline bookings via phone or in-person reservations
+- ABC Ltd’s official website
+- Third-party booking platforms such as MakeYourTrip, LogTrip, Tripster, etc
+- Offline bookings via phone or in-person reservations
 
 All booking, cancellation, and related transactional data is stored in the company’s operational database (OLTP).
 An Extract, Transform, Load (ETL) process is then used to copy and transform this data into a Data Warehouse (DW), which serves as the central source for analysis.
