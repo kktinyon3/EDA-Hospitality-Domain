@@ -27,3 +27,6 @@ Data analysts and scientists query the Data Warehouse using SQL or extract data 
 - Analyze revenue performance and identify key growth areas  
 - Detect seasonal or channel-based booking patterns  
 - Provide actionable recommendations for management  
+
+## Note: 
+- Data files are not included
